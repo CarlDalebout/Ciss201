@@ -1,0 +1,14 @@
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.AssemblyInfoInputs.cache
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.AssemblyInfo.cs
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.csproj.CoreCompileInputs.cache
+/home/student/ciss201/dropbox07/bin/Debug/net8.0/dropbox07
+/home/student/ciss201/dropbox07/bin/Debug/net8.0/dropbox07.deps.json
+/home/student/ciss201/dropbox07/bin/Debug/net8.0/dropbox07.runtimeconfig.json
+/home/student/ciss201/dropbox07/bin/Debug/net8.0/dropbox07.dll
+/home/student/ciss201/dropbox07/bin/Debug/net8.0/dropbox07.pdb
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.dll
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/refint/dropbox07.dll
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.pdb
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/dropbox07.genruntimeconfig.cache
+/home/student/ciss201/dropbox07/obj/Debug/net8.0/ref/dropbox07.dll

@@ -1,0 +1,14 @@
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.AssemblyInfoInputs.cache
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.AssemblyInfo.cs
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.csproj.CoreCompileInputs.cache
+/home/student/ciss201/inclass/09152025/bin/Debug/net8.0/09152025
+/home/student/ciss201/inclass/09152025/bin/Debug/net8.0/09152025.deps.json
+/home/student/ciss201/inclass/09152025/bin/Debug/net8.0/09152025.runtimeconfig.json
+/home/student/ciss201/inclass/09152025/bin/Debug/net8.0/09152025.dll
+/home/student/ciss201/inclass/09152025/bin/Debug/net8.0/09152025.pdb
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.dll
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/refint/09152025.dll
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.pdb
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/09152025.genruntimeconfig.cache
+/home/student/ciss201/inclass/09152025/obj/Debug/net8.0/ref/09152025.dll

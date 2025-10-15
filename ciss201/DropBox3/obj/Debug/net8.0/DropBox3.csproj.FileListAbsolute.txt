@@ -1,0 +1,14 @@
+/home/student/ciss201/inclass/DropBox3/bin/Debug/net8.0/DropBox3
+/home/student/ciss201/inclass/DropBox3/bin/Debug/net8.0/DropBox3.deps.json
+/home/student/ciss201/inclass/DropBox3/bin/Debug/net8.0/DropBox3.runtimeconfig.json
+/home/student/ciss201/inclass/DropBox3/bin/Debug/net8.0/DropBox3.dll
+/home/student/ciss201/inclass/DropBox3/bin/Debug/net8.0/DropBox3.pdb
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.AssemblyInfoInputs.cache
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.AssemblyInfo.cs
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.csproj.CoreCompileInputs.cache
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.dll
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/refint/DropBox3.dll
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.pdb
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/DropBox3.genruntimeconfig.cache
+/home/student/ciss201/inclass/DropBox3/obj/Debug/net8.0/ref/DropBox3.dll
